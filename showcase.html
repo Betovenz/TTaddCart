@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TiktokCart Pro — Showcase</title>
+  <link rel="stylesheet" href="page.css" />
+  <style>
+    #selectedCount {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #666;
+      padding: 12px 14px;
+      background: #f9f9f9;
+      border-left: 3px solid #d0d0d0;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">TiktokCart Pro — Showcase</div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="row" style="align-items:center;">
+        <button id="loadBtn">ดึงข้อมูล Showcase</button>
+        <button id="clearBtn" class="secondary">ล้าง</button>
+      </div>
+      <div id="status" class="status"></div>
+    </section>
+
+    <div class="row">
+      <button id="toggleSelectBtn" class="secondary">
+        เลือกทั้งหมด
+      </button>
+
+      <button id="copySelectedBtn" class="secondary">
+        คัดลอกลิงก์ที่เลือก
+      </button>
+
+      <button id="deleteSelectedBtn" class="secondary">
+        ลบสินค้าที่เลือก
+      </button>
+    </div>
+
+    <section class="panel">
+      <div class="sectionTitle">ผลลัพธ์</div>
+      <div id="results" class="results"></div>
+
+      <details class="raw">
+        <summary>ดูผลลัพธ์ JSON (Debug)</summary>
+        <pre id="rawJson"></pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="showcase.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TiktokCart Pro — เช็คลิงค์สินค้า</title>
+  <link rel="stylesheet" href="page.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">TiktokCart Pro</div>
+    <div class="sub">วางลิงก์ได้หลายลิงก์ แล้วกดเช็คสินค้า</div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <label class="label">วางลิงก์สินค้า (ขึ้นบรรทัดใหม่ / คั่นด้วย comma ได้)</label>
+      <textarea id="urls" placeholder="https://vt.tiktok.com/...
+        , tiktok.com/view/product/... หรือ 17295831124570626..."></textarea>
+
+      <div class="row">
+        <button id="checkBtn">เช็คสินค้า</button>
+        <button id="clearBtn" class="secondary">ล้าง</button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <div class="row">
+      <button id="toggleSelectBtn" class="secondary">
+        เลือกทั้งหมด
+      </button>
+
+      <button id="copySelectedBtn" class="secondary">
+        คัดลอกลิงก์ที่เลือก
+      </button> 
+
+      <button id="addShowcaseBtn" class="btn">
+        เพิ่มเข้า Showcase
+      </button>
+    </div>
+
+    <section class="panel">
+      <div class="sectionTitle">ผลลัพธ์</div>
+      <div id="results" class="results"></div>
+
+      <details class="raw">
+        <summary>ดูผลลัพธ์ JSON (Debug)</summary>
+        <pre id="rawJson"></pre>
+      </details>
+    </section>
+  </main>
+
+  <script src="page.js"></script>
+</body>
+</html>

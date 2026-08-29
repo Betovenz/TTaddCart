@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "TiktokCart Pro - TikTok Link Checker",
+  "version": "1.1.0",
+  "description": "ระบบเช็คลิงก์สินค้า TikTok และจัดการ Showcase แบบมืออาชีพ",
+  "action": {
+    "default_title": "Project E1",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["tabs", "storage"],
+  "host_permissions": ["https://shop.tiktok.com/*"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
